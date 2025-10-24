@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fields>
+        <fullName>Issue_Type__c</fullName>
+        <label>Issue Type</label>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Portal Issue</fullName>
+                    <default>false</default>
+                    <label>Portal Issue</label>
+                </value>
+                <value>
+                    <fullName>Address Validation Issue</fullName>
+                    <default>false</default>
+                    <label>Address Validation Issue</label>
+                </value>
+                <value>
+                    <fullName>Annal Fee Payment Issue</fullName>
+                    <default>false</default>
+                    <label>Annal Fee Payment Issue</label>
+                </value>
+                <value>
+                    <fullName>Delivery Issue</fullName>
+                    <default>false</default>
+                    <label>Delivery Issue</label>
+                </value>
+                <value>
+                    <fullName>BFS Request Renewal Issue</fullName>
+                    <default>false</default>
+                    <label>BFS Request Renewal Issue</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+</CustomObject>
